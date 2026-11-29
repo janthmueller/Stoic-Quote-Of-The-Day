@@ -1,18 +1,18 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Saturday, November 28, 2026
+Sunday, November 29, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-Errare humanum est, sed perseverare diabolicum: 'to err is human, but to persist (in the mistake) is diabolical.
+So other people hurt me? That’s their problem. Their character and actions are not mine. What is done to me is ordained by nature, what I do by my own.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
-Seneca
+Marcus Aurelius
 <!--END_SECTION:quote-author--></strong>
 </p>
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Embracing our humanity means recognizing that making mistakes is an inevitable part of life. Seneca's insight urges us to acknowledge our errors with humility and view them as opportunities for learning and growth. It's perfectly natural to stumble and falter, whether in personal relationships, work environments, or while pursuing our passions. However, the potential harm arises when we persistently repeat these mistakes without reflection or willingness to change. In modern terms, this could be likened to repeatedly ignoring constructive feedback at work, or continuously making unhealthy choices despite knowing their consequences. Such persistence without self-awareness can lead to destructive patterns that not only impact us but also those around us. The "diabolical" aspect serves as a decorative warning against allowing our pride or stubbornness to override our ability to adapt and improve. Instead of clinging to our faults, we should seek to understand the reasons behind them, applying that knowledge to make more thoughtful and deliberate choices moving forward. By doing so, we align ourselves more closely with a path of wisdom and personal development, reducing unnecessary suffering and opening doors to more harmonious experiences.
+Marcus Aurelius invites us to recognize that the actions and behaviors of others are reflections of their own character, not ours, and we should not let them disturb our inner peace. Life presents us with many situations beyond our control, some of which may cause discomfort or challenge our sense of stability. In a contemporary context, think about how we might encounter rudeness from a stranger, criticism from a coworker, or a disagreement with a friend. These circumstances, though they may initially cause pain or frustration, ultimately lie outside our purview of influence. The Stoics remind us that we can’t control how others behave, but we do have complete sovereignty over our reactions and attitudes. By accepting that each event in life is part of the natural order, we are encouraged to focus on cultivating our own virtues and responses. We exert power over our inner lives by choosing patience over anger, understanding over judgment, and composure over distress. Embracing this mindset not only preserves our tranquility but also empowers us to live in alignment with our values, irrespective of the chaos that might swirl around us.
 <!--END_SECTION:quote-interpretation-->
 </div>
