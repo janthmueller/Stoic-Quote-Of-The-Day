@@ -1,10 +1,10 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Saturday, December 12, 2026
+Sunday, December 13, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-In an expression of true gratitude, sadness is conspicuous only by its absence.
+He that sinneth, sinneth unto himself. He that is unjust, hurts himself, in that he makes himself worse than he was before. Not he only that committeth, but he also that omitteth something, is oftentimes unjust.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
 Marcus Aurelius
@@ -13,6 +13,6 @@ Marcus Aurelius
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Cultivating genuine gratitude inherently diminishes the presence of sadness, as gratitude shifts our focus towards acknowledging the positives in our lives. Marcus Aurelius highlights that when we express sincere gratitude, we consciously choose to recognize the blessings and good experiences that fill our days, drawing attention away from negativity and sorrow. This does not mean that life won't present challenges or hardships, but rather in the practice of gratitude, our perspective alters significantly. Imagine a rough day at work when everything seems to go wrong—the project missed its deadline, misunderstandings arose among team members, and even the rain seemed perfectly timed to drench you on the way home. Amidst this, one can choose to find and focus on pockets of gratitude: perhaps it's the support of a colleague, the comfort of a warm meal waiting at home, or even that cozy feeling when changing into dry clothes. Noticing these often-overlooked positives allows light to permeate the dark, reducing sadness's grip. The act of gratitude doesn't erase the tough moments but acts as a lens through which they lose some of their power, while moments of contentment and appreciation steadily fill the space sadness would otherwise occupy. Practicing gratitude regularly nurtures a mindset where sadness becomes less prominent, not through denial but through a deliberate focus on what is good, fostering resilience and a peaceful state of mind.
+In considering our actions, we often think about their impact on others, but Marcus Aurelius reminds us that our choices also deeply affect our own character and well-being. When someone acts unjustly, they're not just causing harm externally; they're essentially degrading themselves, becoming less virtuous and further from their better self. Imagine a colleague at work who cuts corners or takes credit for others' ideas. These actions might momentarily seem beneficial for them, but each decision eats away at their integrity and self-respect. Similarly, injustice isn't just about wrongful deeds; it also includes failing to act when necessary—like ignoring an opportunity to help a friend in need or opting out of a civic duty. This inaction also erodes one's character, as moral strength is built on both what we do and what we refrain from. In modern life, practicing fairness, honesty, and courage, even in small everyday situations, not only helps maintain our moral compass but also ensures that we remain true to ourselves, nurturing a sense of personal growth and dignity.
 <!--END_SECTION:quote-interpretation-->
 </div>
