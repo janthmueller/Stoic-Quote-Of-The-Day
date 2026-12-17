@@ -1,18 +1,18 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Wednesday, December 16, 2026
+Thursday, December 17, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-Small-minded people blame others. Average people blame themselves. The wise see all blame as foolishness.
+Neither worse then or better is a thing made by being praised.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
-Epictetus
+Marcus Aurelius
 <!--END_SECTION:quote-author--></strong>
 </p>
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Blame, whether directed outwardly toward others or inwardly toward oneself, often indicates an oversimplified understanding of life's complexities, according to Epictetus. When we blame others, we may be overlooking our own agency and contributions to a situation, missing out on personal growth opportunities. On the other hand, when we blame ourselves, we risk becoming entangled in unnecessary guilt and self-criticism, often blind to the external factors beyond our control. The truly wise, however, recognize that the act of blaming—whether others or oneself—obscures a clearer, more constructive view of reality. Life's events are rarely black and white, and wisdom lies in accepting circumstances without the impulse to assign fault. In our modern lives, rather than dwelling on who or what is to blame when a project fails at work or when personal relationships become strained, we might instead focus on what can be learned from the experience and how best to move forward. This perspective encourages resilience, growth, and a deeper understanding of both ourselves and the world around us, aligning more closely with the Stoic ideals of acceptance and personal responsibility.
+Praise is often perceived as an indicator of value or success, but Marcus Aurelius suggests that external approval does not inherently alter the true nature or worth of something. Imagine a scenario where a person receives glowing compliments for their achievements at work. While this praise might boost their confidence, it does not necessarily improve their skills or work ethic; rather, these qualities exist independently of others' opinions. Similarly, a beloved piece of art does not become greater in essence because of critics' acclaim; its intrinsic beauty or impact remains the same. Understanding this helps us focus on the inherent quality and virtues of people, actions, or things, rather than relying on fluctuating external validation. It encourages us to cultivate a sense of inner security and wisdom, recognizing that genuine fulfillment and integrity are not contingent upon external praise or criticism. In everyday life, this perspective empowers us to pursue actions aligned with our values and to appreciate the inherent worth in our endeavors, irrespective of the changing waves of societal approval.
 <!--END_SECTION:quote-interpretation-->
 </div>
