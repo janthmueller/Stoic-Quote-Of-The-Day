@@ -1,18 +1,18 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Saturday, December 19, 2026
+Sunday, December 20, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-Do not act as if you were going to live ten thousand years. Death hangs over you. While you live, while it is in your power, be good.
+Don’t seek that all that comes about should come about as you wish, but wish that everything that comes about should come about just as it does, and then you’ll have a calm and happy life.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
-Marcus Aurelius
+Epictetus
 <!--END_SECTION:quote-author--></strong>
 </p>
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-In this insightful passage from Marcus Aurelius, we are reminded of life's finite nature and the urgency to live with purpose and goodness. Death, a certain yet often ignored reality, is likened to a constant presence over our shoulders, urging us not to squander the time we have. When we fall into the trap of assuming life stretches indefinitely before us, we may procrastinate on our goals or delay expressing kindness, thinking there will always be time later. But when we recognize the impermanence of life, we are prompted to act, to embody goodness here and now, for the present moment is our only assurance. In today's fast-paced world, it’s easy to get lost in distractions or push important acts to the periphery for some undefined future. Instead, this stoic wisdom encourages us to seize the moment by being kind in our interactions, striving for personal growth, and intentionally contributing to the well-being of others. As you go through your day, consider how you can live more authentically and virtuously, knowing that each action and choice has the potential to reflect your best self in the here and now.
+Embracing the natural course of life instead of yearning for reality to align with personal desires fosters a sense of peace and contentment. This Stoic wisdom encourages us to accept circumstances as they unfold rather than resisting them or hoping they were different. Imagine you're caught in traffic on your way to a critical meeting. Rather than allowing frustration to build, align your mindset to accept this as an unchangeable aspect of the situation. By shifting focus from wishing the traffic away to accepting it as a reality, you conserve emotional energy and potentially gain a calmer perspective, perhaps using the time for reflection or planning. This acceptance doesn't mean passivity; rather, it's about understanding what is within your control and what isn't. Like when events at work don't go your way or when plans with friends fall through, practicing this form of mental flexibility helps maintain tranquility. By wishing for things to be as they are and finding contentment therein, you cultivate a resilience that turns life's unexpected turns into opportunities for growth, allowing you to navigate the unpredictability of life with more grace and happiness.
 <!--END_SECTION:quote-interpretation-->
 </div>
