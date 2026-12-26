@@ -1,18 +1,18 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Friday, December 25, 2026
+Saturday, December 26, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-Wealth however limited, if it is entrusted to a good guardian, increases by use.
+When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly. They are like this because they can’t tell good from evil.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
-Seneca
+Marcus Aurelius
 <!--END_SECTION:quote-author--></strong>
 </p>
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Seneca's words remind us that true value doesn't lie solely in having abundance, but in how we utilize what we possess. In today's world, this idea can be seen in how we manage our resources, be they financial, personal skills, or time. Imagine a small savings account: its potential isn't realized by simply letting it sit, but by making wise investments, perhaps in education to enhance personal skills or in small ventures that foster growth. Similarly, a talent or skill expands in worth when we practice, refine, and apply it to improve our lives or the lives of others. This concept is akin to nurturing a garden; even with limited seeds, careful tending leads to flourishing growth. By viewing our resources through the lens of stewardship rather than possession, we acknowledge that responsible and thoughtful action can amplify our modest means, turning them into a source of greater prosperity and well-being. Whether handling a tight budget or managing personal strengths, the principle underscores the importance of prudent stewardship, encouraging us to cultivate and expand our resources through conscientious effort and wise decisions.
+Waking up with the awareness that we may encounter difficult people throughout the day helps us brace ourselves with patience and understanding. Recognizing that people might be meddling, ungrateful, or arrogant doesn't mean we should expect the worst but rather anticipate the need for empathy. By understanding these behaviors stem from an inability to discern what is genuinely good or virtuous, we can view such conduct through a lens of compassion rather than judgment. Much like encountering traffic on a busy morning commute, acknowledging that these challenges are part of life enables us to remain calm and resilient. This mindset creates a buffer against frustration and disappointment, allowing us to engage with others from a place of peace and wisdom, rather than reacting to their negative actions. In our daily interactions, maintaining this perspective ensures that we respond with integrity, shielding our inner tranquility from being disturbed by the flaws of others. By setting this intention each morning, we cultivate a resilience that carries us gracefully through the complexities of human relationships, preserving our own sense of well-being.
 <!--END_SECTION:quote-interpretation-->
 </div>
