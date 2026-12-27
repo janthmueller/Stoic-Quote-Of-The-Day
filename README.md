@@ -1,10 +1,10 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Saturday, December 26, 2026
+Sunday, December 27, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly. They are like this because they can’t tell good from evil.
+Thus thou must use to keep thyself to the first motions and apprehensions of things, as they present themselves outwardly; and add not unto them from within thyself through mere conceit and opinion.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
 Marcus Aurelius
@@ -13,6 +13,6 @@ Marcus Aurelius
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Waking up with the awareness that we may encounter difficult people throughout the day helps us brace ourselves with patience and understanding. Recognizing that people might be meddling, ungrateful, or arrogant doesn't mean we should expect the worst but rather anticipate the need for empathy. By understanding these behaviors stem from an inability to discern what is genuinely good or virtuous, we can view such conduct through a lens of compassion rather than judgment. Much like encountering traffic on a busy morning commute, acknowledging that these challenges are part of life enables us to remain calm and resilient. This mindset creates a buffer against frustration and disappointment, allowing us to engage with others from a place of peace and wisdom, rather than reacting to their negative actions. In our daily interactions, maintaining this perspective ensures that we respond with integrity, shielding our inner tranquility from being disturbed by the flaws of others. By setting this intention each morning, we cultivate a resilience that carries us gracefully through the complexities of human relationships, preserving our own sense of well-being.
+Marcus Aurelius emphasizes the importance of perceiving the world as it truly is, without adding layers of personal bias or unfounded assumptions. In our everyday lives, this approach encourages us to observe situations with clarity and refrain from immediately jumping to conclusions based on our internal narratives or past experiences. Imagine being in a meeting at work and witnessing a colleague acting brusquely. Instead of presuming they are intentionally rude, perhaps viewing their behavior through a lens crafted by stress or personal issues might be more accurate. By maintaining this initial objective awareness, we choose to see events and behaviors as they factually unfold, setting aside the speculation that our minds often conjure up. This practice helps prevent unnecessary misunderstandings and emotional turmoil, cultivating a more composed and balanced outlook on life. It reminds us that by staying anchored in present observations rather than getting swept away by inner conjectures, we invite greater clarity and peace in our interactions with the world.
 <!--END_SECTION:quote-interpretation-->
 </div>
