@@ -1,18 +1,18 @@
 <h1 align="center">Stoic Quote of the Day</h1>
 <p align="center"><em><!--START_SECTION:current-date-->
-Sunday, December 27, 2026
+Monday, December 28, 2026
 <!--END_SECTION:current-date--></em></p>
 <p align="center">
     <em><!--START_SECTION:quote-text-->
-Thus thou must use to keep thyself to the first motions and apprehensions of things, as they present themselves outwardly; and add not unto them from within thyself through mere conceit and opinion.
+The problem, Paulinus, is not that we have a short life, but that we waste time.
 <!--END_SECTION:quote-text--></em><br>
     <strong>— <!--START_SECTION:quote-author-->
-Marcus Aurelius
+Seneca
 <!--END_SECTION:quote-author--></strong>
 </p>
 
 <div align="center" style="max-width:600px;margin:0 auto;">
 <!--START_SECTION:quote-interpretation-->
-Marcus Aurelius emphasizes the importance of perceiving the world as it truly is, without adding layers of personal bias or unfounded assumptions. In our everyday lives, this approach encourages us to observe situations with clarity and refrain from immediately jumping to conclusions based on our internal narratives or past experiences. Imagine being in a meeting at work and witnessing a colleague acting brusquely. Instead of presuming they are intentionally rude, perhaps viewing their behavior through a lens crafted by stress or personal issues might be more accurate. By maintaining this initial objective awareness, we choose to see events and behaviors as they factually unfold, setting aside the speculation that our minds often conjure up. This practice helps prevent unnecessary misunderstandings and emotional turmoil, cultivating a more composed and balanced outlook on life. It reminds us that by staying anchored in present observations rather than getting swept away by inner conjectures, we invite greater clarity and peace in our interactions with the world.
+In our daily lives, it's easy to fall into the trap of feeling like there simply isn't enough time to do everything we want. Yet, Seneca's insight encourages us to reevaluate how we perceive and utilize the time we have. Rather than lamenting a short life, he prompts us to recognize that the true squandering of time often lies in our own hands—through distractions, procrastination, and the pursuit of trivial pursuits that don't truly enrich our lives. Consider the hours spent mindlessly scrolling through social media or the days consumed by worries beyond our control. These moments can accumulate swiftly, leaving us with the false impression of a fleeting life. By becoming more conscious of how we spend our moments and aligning our actions with our values and goals, we can transform our experience of time into one of abundance. Moments of quiet reflection, meaningful connections with others, and personal growth activities can bring a greater sense of fulfillment. Thus, life becomes not about the quantity of years, but the quality of moments we cherish and the intention with which we approach each day.
 <!--END_SECTION:quote-interpretation-->
 </div>
